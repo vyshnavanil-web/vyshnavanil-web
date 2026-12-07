@@ -1,16 +1,55 @@
-## Hi there 👋
+👋 Hi, I’m Vyshnav AS
 
-<!--
-**vyshnavanil-web/vyshnavanil-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔐 Cybersecurity | OCSP Trained
 
-Here are some ideas to get you started:
+⸻
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+👨‍💻 About Me
+
+Computer Science graduate with an interest in Cybersecurity and Technology.
+
+Completed OCSP (Offensive Cyber Security Professional) training.
+
+Interested in Ethical Hacking, Network Security, Linux, Python, and Security Operations.
+
+⸻
+
+🛠️ Skills & Technologies
+
+* Cybersecurity Fundamentals
+* Ethical Hacking
+* Network Security
+* Python
+* Linux
+* SQL
+* Windows Server
+* Ubuntu Server
+
+🔧 Tools
+
+* Kali Linux
+* Metasploit Framework
+* Wazuh SIEM
+* Git & GitHub
+
+🎓 Education & Training
+
+* BSc Computer Science
+* OCSP – Training Completed
+
+🚀 Projects & Practice
+
+* Cybersecurity Lab Practice
+* Linux Commands
+* Networking Fundamentals
+* Python Projects
+* AI Disaster Misinformation Verifier
+
+📫 Connect With Me
+
+* GitHub: https://github.com/vyshnavanil-web
+* LinkedIn: Add your LinkedIn profile
+
+⸻
+
+⭐ Learning | Practicing | Growing
