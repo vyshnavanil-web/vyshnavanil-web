@@ -8,7 +8,7 @@
 
 # 👋 Hello All, I'm Vyshnav AS
 
-### `Cybersecurity Enthusiast | Ethical Hacking | SOC Analyst Enthusiast | Aspiring Security Engineer`
+### `Cybersecurity Enthusiast | Ethical Hacking | SOC Analyst Enthusiast`
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Exploring+Cybersecurity+%F0%9F%94%90;Learning+Ethical+Hacking+%F0%9F%92%BB;Exploring+SOC+%26+SIEM+Operations+%F0%9F%9B%A1%EF%B8%8F;Building+Security+Projects+%F0%9F%9A%80;Learning+Something+New+Every+Day+%E2%9A%A1" />
 
