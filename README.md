@@ -10,12 +10,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Exploring+Cybersecurity+%F0%9F%94%90;Learning+Ethical+Hacking+%F0%9F%92%BB;Exploring+SOC+%26+SIEM+Operations+%F0%9F%9B%A1%EF%B8%8F;Building+Security+Projects+%F0%9F%9A%80;Learning+Something+New+Every+Day+%E2%9A%A1" />
 
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=vyshnavanil-web&label=PROFILE%20VIEWS&color=00D9FF&style=for-the-badge"/>
-
-<br/><br/>
-
 [![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vyshnavanil-web)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vyshnav-as-376255313)
 [![Gmail](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vyshnavanil140@gmail.com)
