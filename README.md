@@ -1,22 +1,23 @@
-
 <h1 align="center">Hi, I'm Vyshnav AS 👋</h1>
 
-<h3 align="center">Cybersecurity | Network Security | OCSP</h3>
+<h3 align="center">Cybersecurity | Network Security | OCSP Trained</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/OCSP-Course%20Completed-00A884?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Cybersecurity-Professional%20Training-2563EB?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/OCSP-Training%20Completed-00C853?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Cybersecurity-Information%20Security-blue?style=for-the-badge" />
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-Computer Science professional with completed OCSP cybersecurity training and an interest in information security.
+I am a **BSc Computer Science graduate** with completed **OCSP Cybersecurity Training**.
 
-Focused on cybersecurity fundamentals, network security, Linux environments, and Python programming.
+My technical foundation includes Cybersecurity Fundamentals, Network Security, Linux, and Python Programming.
 
-Interested in security operations, vulnerability assessment, and developing practical cybersecurity skills.
+I have explored cybersecurity concepts through practical labs and exercises, with an interest in security operations, threat analysis, and vulnerability assessment.
+
+Currently enhancing my technical skills through placement training and preparing for opportunities in the cybersecurity field.
 
 ---
 
@@ -33,26 +34,25 @@ Interested in security operations, vulnerability assessment, and developing prac
 
 ---
 
-## 🔧 Tools & Technologies
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,windows,python,mysql,git,github,vscode"/>
-</p>
+## 🛠️ Tools & Technologies
 
 - Kali Linux
 - Metasploit Framework
 - Wazuh SIEM
+- Ubuntu
+- Windows Server
+- Git & GitHub
 
 ---
 
 ## 🎓 Education & Training
 
-- BSc Computer Science
-- OCSP Cybersecurity Training – Completed
+- **BSc Computer Science** – Graduate
+- **OCSP Cybersecurity Training** – Completed
 
 ---
 
-## 🚀 Projects
+## 🚀 Projects & Practical Learning
 
 - AI Disaster Misinformation Verifier
 - Cybersecurity Practical Labs
@@ -60,18 +60,28 @@ Interested in security operations, vulnerability assessment, and developing prac
 
 ---
 
-## 📫 Connect With Me
+## 🎯 Areas of Interest
+
+- Cybersecurity
+- Network Security
+- Security Operations (SOC)
+- Vulnerability Assessment
+- Information Security
+
+---
+
+## 🤝 Connect With Me
 
 <p align="left">
   <a href="https://github.com/vyshnavanil-web">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github"/>
+    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" />
   </a>
   <a href="https://www.linkedin.com/in/vyshnav-as-37-6255313/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
   </a>
 </p>
 
 ---
 <p align="center">
-  <i>Learning continuously. Building practical skills. Growing in cybersecurity.</i>
+  <i>Learning continuously. Building skills. Exploring cybersecurity.</i>
 </p>
