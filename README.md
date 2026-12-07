@@ -132,20 +132,6 @@
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=vyshnavanil-web&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vyshnavanil-web&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-
-<img src="https://streak-stats.demolab.com?user=vyshnavanil-web&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
 ## 🤝 Connect With Me
 
 <div align="center">
