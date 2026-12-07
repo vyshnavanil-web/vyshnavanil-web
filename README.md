@@ -222,21 +222,6 @@ Kerala University | 2023 – 2026
 Offenso Hackers Academy | In Progress
 
 </div>
----
-
-## 📊 GITHUB STATISTICS
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vyshnavanil-web&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vyshnavanil-web&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF"/>
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=vyshnavanil-web&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF"/>
-
-</div>
 
 ---
 
