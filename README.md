@@ -237,7 +237,7 @@ Offenso Hackers Academy | In Progress
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin"/>
 </a>
 
-<a href="mailto:vyshnavanil140@gmail.com">
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=vyshnavanil140@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail"/>
 </a>
 
