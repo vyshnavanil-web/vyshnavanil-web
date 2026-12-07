@@ -1,7 +1,8 @@
 <div align="center">
+# Hi there, I'm Vyshnav AS 👋
 
-</div>
 ### Cybersecurity Learner | SOC & SIEM | Network Security | OCSP Trainee
+</div>
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Cybersecurity+Enthusiast;Exploring+Ethical+Hacking;Learning+Network+Security;Building+Security+Projects" />
 
 </div>
