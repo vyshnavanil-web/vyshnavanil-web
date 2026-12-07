@@ -7,7 +7,7 @@
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Cybersecurity+Learner;SOC+%26+SIEM+Enthusiast;Network+Security+Learner;OSCP+Training+in+Progress;Learning+Today+%7C+Securing+Tomorrow" />
 
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/vyshnavanil-web)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vyshnav-as-376255313?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app)
 [![OSCP Training](https://img.shields.io/badge/OSCP-Training-7B2CBF?style=for-the-badge)](https://www.offsec.com/courses/pen-200/)
 
 </div>
@@ -181,7 +181,7 @@ I enjoy exploring cybersecurity concepts, working with practical lab environment
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vyshnavanil-web)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vyshnav-as-376255313?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app)
 
 </div>
 
