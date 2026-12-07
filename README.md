@@ -6,9 +6,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020024,50:003B73,100:00D9FF&height=220&section=header&text=VYSHNAV%20AS&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=CYBERSECURITY%20%7C%20NETWORK%20SECURITY%20%7C%20SOC%20%26%20SIEM&descAlignY=58&descSize=15&animation=fadeIn" width="100%"/>
 
-# 👋 Hello, I'm Vyshnav AS
+# 👋 Hello All, I'm Vyshnav AS
 
-### `Cybersecurity Learner | Ethical Hacking | SOC Analyst Enthusiast`
+### `Cybersecurity Enthusiast | Ethical Hacking | SOC Analyst Enthusiast | Aspiring Security Engineer`
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Exploring+Cybersecurity+%F0%9F%94%90;Learning+Ethical+Hacking+%F0%9F%92%BB;Exploring+SOC+%26+SIEM+Operations+%F0%9F%9B%A1%EF%B8%8F;Building+Security+Projects+%F0%9F%9A%80;Learning+Something+New+Every+Day+%E2%9A%A1" />
 
@@ -215,16 +215,6 @@ Currently exploring vulnerable environments and practical security testing.
 <br/><br/>
 
 <img width="75%" src="https://streak-stats.demolab.com?user=vyshnavanil-web&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF"/>
-
-</div>
-
----
-
-## 🐍 CONTRIBUTION ACTIVITY
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/vyshnavanil-web/vyshnavanil-web/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake"/>
 
 </div>
 
