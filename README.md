@@ -126,7 +126,7 @@ Currently focused on placement preparation and building a career in the cybersec
   <a href="https://github.com/vyshnavanil-web">
     <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
   </a>
-  <a href="https://www.linkedin.com/in/vyshnav-as-37-6255313/">
+  <a href="https://www.linkedin.com/in/vyshnav-as-376255313?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
   </a>
 </p>
