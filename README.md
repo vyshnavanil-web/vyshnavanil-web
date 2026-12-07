@@ -37,19 +37,46 @@
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white"/>
 </p>
-### Cybersecurity & Tools
+<!-- CYBERSECURITY & PENETRATION TESTING -->
 
-<p>
-<img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-<img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"/>
-<img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white"/>
-<img src="https://img.shields.io/badge/Nmap-214478?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Wazuh-0266C8?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/BloodHound-DC143C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Nikto-333333?style=for-the-badge"/>
+### 🔐 Cybersecurity & Penetration Testing
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Nmap-214478?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/BloodHound-DC143C?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Nikto-333333?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/WhatWeb-444444?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/cURL-073551?style=for-the-badge&logo=curl&logoColor=white"/>
 </p>
 
+### 🖥️ Operating Systems & Security Platforms
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge&logo=windows&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Wazuh-0266C8?style=for-the-badge"/>
+</p>
+
+### 🧪 Hands-on Penetration Testing Labs
+
+- Metasploitable 2
+- Sunset VM
+- DC-7
+- DC-9
+- Windows Server Lab
+- Additional Vulnerable Virtual Machine Labs
+
+### 🌐 Cybersecurity Learning & Practice Platforms
+
+<p align="left">
+  <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Hack_The_Box-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black"/>
+</p>
 ### Development Tools
 
 <p>
