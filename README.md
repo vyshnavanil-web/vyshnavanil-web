@@ -4,8 +4,6 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020024,50:003B73,100:00D9FF&height=220&section=header&text=VYSHNAV%20AS&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=CYBERSECURITY%20%7C%20NETWORK%20SECURITY%20%7C%20SOC%20%26%20SIEM&descAlignY=58&descSize=15&animation=fadeIn" width="100%"/>
-
 # 👋 Hello All, I'm Vyshnav AS
 
 ### `Cybersecurity Enthusiast | Ethical Hacking | SOC Analyst Enthusiast`
