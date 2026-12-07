@@ -16,7 +16,7 @@
 - 🔐 Currently learning Cybersecurity and Ethical Hacking
 - 🛡️ Interested in SOC Operations, SIEM and Network Security
 - 🐧 Exploring Linux, Kali Linux and Windows Security
-- 🎯 Currently pursuing Offenso Certified Security Professional (OCSP) 
+- 🎯 Currently pursuing Offenso Certified Security Professional (OCSP) at Offenso Hackers Academy
 - 💡 Passionate about learning, experimenting and building security projects
 
 ---
@@ -37,7 +37,6 @@
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white"/>
 </p>
-<!-- CYBERSECURITY & PENETRATION TESTING -->
 
 ### 🔐 Cybersecurity & Penetration Testing
 
@@ -56,7 +55,6 @@
 
 <p align="left">
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white"/>
   <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white"/>
   <img src="https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge&logo=windows&logoColor=white"/>
   <img src="https://img.shields.io/badge/Wazuh-0266C8?style=for-the-badge"/>
@@ -77,13 +75,15 @@
   <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white"/>
   <img src="https://img.shields.io/badge/Hack_The_Box-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black"/>
 </p>
- 🛠️ Development Tools
+
+### 🛠️ Development Tools
 
 <p align="left">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
 </p>
+
 ---
 
 ## 🚀 Projects
@@ -92,17 +92,19 @@
 
 - Developed a system to classify disaster-related information as Real, Fake or Misleading.
 - Used Machine Learning and Natural Language Processing.
-- Technologies: Python, TF-IDF, NLTK, Scikit-learn, Streamlit, OpenCV and TensorFlow.
+- Built an interactive Streamlit interface for text and image analysis.
+- Technologies: Python, TF-IDF, NLTK, Pandas, NumPy, Scikit-learn, Streamlit, OpenCV and TensorFlow.
 
 ### 2. ProFestival – Festival Booking Management System
 
 - Developed a web-based festival booking management system.
 - Includes Admin, Manager and Public User modules.
-- Technologies: PHP, MySQL, HTML and CSS.
+- Enables users to browse events, book festival programmes and manage registrations.
+- Technologies: PHP, MySQL, JavaScript, HTML, CSS and Bootstrap.
 
 ### 3. Mutillidae II Web Application Penetration Testing
 
-- Performed security testing in an authorized local vulnerable lab environment.
+- Performed security testing in an authorised local vulnerable lab environment.
 - Explored web application vulnerabilities and security misconfigurations.
 - Identified findings including reflected XSS, SQL injection indicators and information exposure.
 - Tools: Kali Linux, Nmap, WhatWeb, Nikto and cURL.
@@ -118,14 +120,15 @@
 - SIEM Tools
 - Vulnerability Assessment
 - Windows Security
+- Active Directory Security
 
 ---
 
 ## 🎓 Education & Training
 
 - **BSc Computer Science** – Graduate
-- **Cybersecurity Training** – Currently Learning
 - **Offenso Certified Security Professional (OCSP)** – In Progress
+- **Training Academy:** Offenso Hackers Academy
 
 ---
 
@@ -148,13 +151,13 @@
 <div align="center">
 
 <a href="https://github.com/vyshnavanil-web">
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<a href="https://www.linkedin.com/in/vyshnav-as-376255313?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app">
-<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<a href="https://www.linkedin.com/in/vyshnav-as-376255313">
+  <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="mailto:vyshnavanil140@gmail.com">
-<img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 </div>
