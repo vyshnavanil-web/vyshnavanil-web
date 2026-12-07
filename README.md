@@ -2,9 +2,9 @@
 
 # Hi there, I'm Vyshnav AS 👋
 
-### Cybersecurity Enthusiast | SOC & SIEM | Network Security
+### Cybersecurity Learner | SOC & SIEM | Network Security | OSCP Trainee
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Cybersecurity+Learner;SOC+%26+SIEM+Enthusiast;Network+Security;OSCP+Training+in+Progress;Learning+Today+%7C+Securing+Tomorrow" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Cybersecurity+Learner;SOC+%26+SIEM+Enthusiast;Network+Security+Learner;OSCP+Training+in+Progress;Learning+Today+%7C+Securing+Tomorrow" />
 
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/vyshnavanil-web)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
@@ -16,9 +16,9 @@
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Vyshnav AS**, a Computer Science graduate passionate about Cybersecurity and Information Security.
+Hello! I'm **Vyshnav AS**, a Computer Science graduate and aspiring cybersecurity professional with a strong interest in Cybersecurity and Information Security.
 
-I'm currently pursuing cybersecurity training with an interest in penetration testing, network security, and defensive security operations.
+I'm currently pursuing cybersecurity training and continuously developing my practical skills in penetration testing, network security, and defensive security operations.
 
 My technical learning includes:
 
@@ -29,7 +29,7 @@ My technical learning includes:
 - ⚔️ Vulnerability Assessment and Penetration Testing
 - 💻 Python Programming and Security Fundamentals
 
-I enjoy exploring cybersecurity concepts, working with practical lab environments, and continuously developing my technical skills.
+I enjoy exploring cybersecurity concepts, working with practical lab environments, and continuously improving my technical knowledge.
 
 🎯 **Career Goal:** Building a professional career in the Cybersecurity industry.
 
@@ -60,13 +60,14 @@ I enjoy exploring cybersecurity concepts, working with practical lab environment
 | Penetration Testing | Reconnaissance, Security Testing Fundamentals |
 | Operating Systems | Kali Linux, Ubuntu, Windows Server |
 | Programming | Python Basics, SQL Basics |
+| Web Development | HTML, CSS, PHP, MySQL |
 
 ---
 
 ## 🛠️ Tools & Technologies
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=linux,ubuntu,windows,python,mysql,git,github,vscode"/>
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,windows,python,php,mysql,html,css,git,github,vscode"/>
 </p>
 
 <p align="center">
@@ -125,7 +126,7 @@ I enjoy exploring cybersecurity concepts, working with practical lab environment
 - Supports festival programme management and booking requests.
 - Includes booking purpose and initial payment functionality.
 
-**Technologies:** PHP, HTML, CSS, JavaScript, [Add actual database].
+**Technologies:** PHP, MySQL, SQL, HTML, CSS.
 
 ---
 
@@ -135,7 +136,7 @@ I enjoy exploring cybersecurity concepts, working with practical lab environment
 
 - Performed authorized penetration testing against the intentionally vulnerable OWASP Mutillidae II local training application.
 - Conducted reconnaissance and web technology fingerprinting.
-- Tested web application security weaknesses using OWASP Top 10 concepts.
+- Tested selected web application security weaknesses using OWASP Top 10 concepts.
 - Investigated Reflected Cross-Site Scripting (XSS) and SQL Injection indicators.
 - Identified directory indexing and information disclosure issues.
 - Reviewed PHP configuration exposure and Apache server-status information.
@@ -180,7 +181,7 @@ I enjoy exploring cybersecurity concepts, working with practical lab environment
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vyshnavanil-web)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vyshnav-as-376255313?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
 
 </div>
 
