@@ -2,7 +2,7 @@
 
 # Hi there, I'm Vyshnav AS 👋
 
-### Cybersecurity Learner | SOC & SIEM | Network Security | OSCP Training
+### Cybersecurity Learner | SOC & SIEM | Network Security | OCSP Trainer
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Cybersecurity+Enthusiast;Exploring+Ethical+Hacking;Learning+Network+Security;Building+Security+Projects" />
 
@@ -16,7 +16,7 @@
 - 🔐 Currently learning Cybersecurity and Ethical Hacking
 - 🛡️ Interested in SOC Operations, SIEM and Network Security
 - 🐧 Exploring Linux, Kali Linux and Windows Security
-- 🎯 Currently pursuing OSCP-related training
+- 🎯 Currently pursuing OCSP-related training
 - 💡 Passionate about learning, experimenting and building security projects
 
 ---
@@ -120,7 +120,7 @@
 <a href="https://github.com/vyshnavanil-web">
 <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<a href="YOUR_LINKEDIN_URL">
+<a href="https://www.linkedin.com/in/vyshnav-as-376255313?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app">
 <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="mailto:vyshnavanil140@gmail.com">
