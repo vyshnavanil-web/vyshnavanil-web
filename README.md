@@ -189,7 +189,7 @@ Currently exploring vulnerable environments and practical security testing.
 
 ## 🎓 EDUCATION & ACADEMIC BACKGROUND
 
-<div align="center">
+<div>
 
 ### 🎓 Bachelor of Science (B.Sc.) – Computer Science
 
