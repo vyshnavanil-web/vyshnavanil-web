@@ -2,7 +2,7 @@
 
 # Hi there, I'm Vyshnav AS 👋
 
-### Cybersecurity Learner | SOC & SIEM | Network Security | OCSP Trainer
+### Cybersecurity Learner | SOC & SIEM | Network Security | OCSP Trainee
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Cybersecurity+Enthusiast;Exploring+Ethical+Hacking;Learning+Network+Security;Building+Security+Projects" />
 
@@ -16,7 +16,7 @@
 - 🔐 Currently learning Cybersecurity and Ethical Hacking
 - 🛡️ Interested in SOC Operations, SIEM and Network Security
 - 🐧 Exploring Linux, Kali Linux and Windows Security
-- 🎯 Currently pursuing OCSP-related training
+- 🎯 Currently pursuing Offenso Certified Security Professional (OCSP) 
 - 💡 Passionate about learning, experimenting and building security projects
 
 ---
@@ -95,7 +95,7 @@
 
 - **BSc Computer Science** – Graduate
 - **Cybersecurity Training** – Currently Learning
-- **OSCP-related Training** – In Progress
+- **Offenso Certified Security Professional (OCSP)** – In Progress
 
 ---
 
