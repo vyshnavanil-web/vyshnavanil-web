@@ -187,14 +187,41 @@ Currently exploring vulnerable environments and practical security testing.
 
 ---
 
-## 🎓 EDUCATION & CERTIFICATION
+## 🎓 EDUCATION & ACADEMIC BACKGROUND
 
-🎓 **BSc Computer Science** — Graduate
+<div align="center">
 
-🔐 **Offenso Certified Security Professional (OCSP)** — In Progress
+### 🎓 Bachelor of Science (B.Sc.) – Computer Science
 
-🏢 **Offenso Hackers Academy**
+**Sree Sankara Vidyapeetom College, Nagaroor**
 
+Kerala University | 2023 – 2026
+
+---
+
+### 🏫 Higher Secondary Education (Plus Two)
+
+**Navabharath Higher Secondary School, Attingal**
+
+2021 – 2023
+
+---
+
+### 📚 Secondary Education (SSLC)
+
+**Sr. Elizabeth Joel CSI English Medium Higher Secondary School**
+
+2020 – 2021
+
+---
+
+### 🔐 Professional Training
+
+**Offenso Certified Security Professional (OCSP)**
+
+Offenso Hackers Academy | In Progress
+
+</div>
 ---
 
 ## 📊 GITHUB STATISTICS
